@@ -1,0 +1,135 @@
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\ProjectFinal.exe.config
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\ProjectFinal.exe
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\ProjectFinal.pdb
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.csproj.AssemblyReference.cache
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.FrmLogin.resources
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.Properties.Resources.resources
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.csproj.GenerateResource.cache
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.csproj.CoreCompileInputs.cache
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.exe
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.pdb
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.exe.config
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.FrmLogPegawai.resources
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.frmMainPemilik.resources
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.FrmLogPemilik.resources
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\MySql.Data.dll
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\Google.Protobuf.dll
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\ZstdNet.dll
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\K4os.Compression.LZ4.Streams.dll
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\BouncyCastle.Crypto.dll
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\Ubiety.Dns.Core.dll
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\System.Buffers.dll
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\K4os.Compression.LZ4.dll
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\K4os.Hash.xxHash.dll
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\bin\Debug\MySql.Data.xml
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.csproj.SuggestedBindingRedirects.cache
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectFinal.FrmMainPegawai.resources
+C:\Users\JOURDY\source\repos\ProjectFinal\ProjectFinal\obj\Debug\ProjectF.C6B352A1.Up2Date
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\ProjectFinal.exe.config
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\ProjectFinal.exe
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\ProjectFinal.pdb
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\MySql.Data.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\Google.Protobuf.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\ZstdNet.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\BouncyCastle.Crypto.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\Ubiety.Dns.Core.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\System.Buffers.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\K4os.Compression.LZ4.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\K4os.Hash.xxHash.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\bin\Debug\MySql.Data.xml
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.csproj.AssemblyReference.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.csproj.SuggestedBindingRedirects.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.exe.config
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.FrmLogin.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.FrmLogPegawai.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.FrmMainPegawai.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.frmMainPemilik.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.FrmLogPemilik.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.Properties.Resources.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.csproj.GenerateResource.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.csproj.CoreCompileInputs.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectF.C6B352A1.Up2Date
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.exe
+D:\Semester 5\vispro\backup\ProjectFinal Bup\ProjectFinal\obj\Debug\ProjectFinal.pdb
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\ProjectFinal.exe.config
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\ProjectFinal.exe
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\ProjectFinal.pdb
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\MySql.Data.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\Google.Protobuf.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\ZstdNet.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\BouncyCastle.Crypto.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\Ubiety.Dns.Core.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\System.Buffers.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\K4os.Compression.LZ4.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\K4os.Hash.xxHash.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\bin\Debug\MySql.Data.xml
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.csproj.AssemblyReference.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.csproj.SuggestedBindingRedirects.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.exe.config
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.FrmLogin.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.FrmLogPegawai.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.FrmMainPegawai.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.frmMainPemilik.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.FrmLogPemilik.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.Properties.Resources.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.csproj.GenerateResource.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.csproj.CoreCompileInputs.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectF.C6B352A1.Up2Date
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.exe
+D:\Semester 5\vispro\backup\ProjectFinal Bup2\ProjectFinal\obj\Debug\ProjectFinal.pdb
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\ProjectFinal.exe.config
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\ProjectFinal.exe
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\ProjectFinal.pdb
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\MySql.Data.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\Google.Protobuf.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\ZstdNet.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\BouncyCastle.Crypto.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\Ubiety.Dns.Core.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\System.Buffers.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\K4os.Compression.LZ4.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\K4os.Hash.xxHash.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\bin\Debug\MySql.Data.xml
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.csproj.AssemblyReference.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.csproj.SuggestedBindingRedirects.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.exe.config
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.FrmLogin.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.FrmLogPegawai.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.FrmMainPegawai.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.frmMainPemilik.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.FrmLogPemilik.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.Properties.Resources.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.csproj.GenerateResource.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.csproj.CoreCompileInputs.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectF.C6B352A1.Up2Date
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.exe
+D:\Semester 5\vispro\backup\ProjectFinal Bup3\ProjectFinal\obj\Debug\ProjectFinal.pdb
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\ProjectFinal.exe.config
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\ProjectFinal.exe
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\ProjectFinal.pdb
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\MySql.Data.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\Google.Protobuf.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\ZstdNet.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\K4os.Compression.LZ4.Streams.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\BouncyCastle.Crypto.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\Ubiety.Dns.Core.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\System.Buffers.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\K4os.Compression.LZ4.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\K4os.Hash.xxHash.dll
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\bin\Debug\MySql.Data.xml
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.csproj.AssemblyReference.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.csproj.SuggestedBindingRedirects.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.exe.config
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.FrmLogin.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.FrmLogPegawai.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.FrmMainPegawai.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.frmMainPemilik.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.FrmLogPemilik.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.Properties.Resources.resources
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.csproj.GenerateResource.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.csproj.CoreCompileInputs.cache
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectF.C6B352A1.Up2Date
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.exe
+D:\Semester 5\vispro\backup\ProjectFinal Bup4\ProjectFinal\obj\Debug\ProjectFinal.pdb
